@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    color: #222;
+}
+
+header, main, footer {
+    padding: 15px;
+}
+
+h1, h2, h3 {
+    color: #123b63;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 15px 0;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #123b63;
+    color: white;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+input, textarea {
+    margin: 8px 0;
+    padding: 8px;
+}
+
+footer {
+    text-align: center;
+}
